@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" alt="ruxn labs. Open source software for the computers you already own." width="100%">
+<img src="https://raw.githubusercontent.com/ruxnlabs/.github/main/profile/banner.png" alt="ruxn labs. Open source software for the computers you already own." width="100%">
 
 <br>
 
@@ -12,7 +12,7 @@
 
 | | |
 |:---:|:---:|
-| <a href="https://github.com/ruxnlabs/guesthouse"><img src="guesthouse.png" width="88" alt="Guesthouse"></a> | <a href="https://github.com/ruxnlabs/remoteman"><img src="remoteman.png" width="88" alt="remoteman"></a> |
+| <a href="https://github.com/ruxnlabs/guesthouse"><img src="https://raw.githubusercontent.com/ruxnlabs/.github/main/profile/guesthouse.png" width="88" alt="Guesthouse"></a> | <a href="https://github.com/ruxnlabs/remoteman"><img src="remoteman.png" width="88" alt="remoteman"></a> |
 | **[Guesthouse](https://github.com/ruxnlabs/guesthouse)** | **[remoteman](https://github.com/ruxnlabs/remoteman)** |
 | A real GPU in your virtual machines. | Your computers, on every screen you own. |
 | Windows and Linux virtual machines that share the graphics card your desktop is already using, with the card maker's own driver inside. | Streams your computer's desktop to your other devices at full quality, straight from device to computer, encrypted end to end. |
