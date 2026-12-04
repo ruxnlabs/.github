@@ -4,7 +4,7 @@
 
 <br>
 
-**[Website](https://ruxn.com)** · **[Discord](https://discord.gg/rN3VARayZV)**
+**[Website](https://ruxn.com)** · **[Enterprise](https://ruxn.com/enterprise/)** · **[Discord](https://discord.gg/rN3VARayZV)**
 
 </div>
 
