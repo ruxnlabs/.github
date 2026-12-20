@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ruxnlabs/.github/main/profile/banner.png" alt="ruxn labs. Open source software for the computers you already own." width="100%">
+<img src="https://raw.githubusercontent.com/ruxnlabs/.github/main/profile/banner.png" alt="ruxn labs. Software built in the open for the computers you already own." width="100%">
 
 <br>
 
